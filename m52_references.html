@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M52 (NGC 7654) — Literature References</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:       #0d1117;
+    --surface:  #161b22;
+    --border:   #21262d;
+    --accent:   #58a6ff;
+    --gold:     #d4a843;
+    --text:     #e6edf3;
+    --muted:    #8b949e;
+    --tag-bg:   #1f2937;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 18px;
+    line-height: 1.65;
+    min-height: 100vh;
+    padding: 0 1rem;
+  }
+
+  header {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 3.5rem 0 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--text);
+  }
+
+  h1 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .subtitle {
+    margin-top: 0.6rem;
+    color: var(--muted);
+    font-size: 1rem;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2.5rem 0 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1.6rem 1.8rem;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: border-color 0.18s, background 0.18s;
+    position: relative;
+  }
+
+  .card:hover {
+    border-color: var(--accent);
+    background: #1a2130;
+  }
+
+  .card-index {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    color: var(--gold);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.35;
+    margin-bottom: 0.5rem;
+    color: var(--text);
+  }
+
+  .card-authors {
+    font-style: italic;
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    background: var(--tag-bg);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    padding: 0.2em 0.6em;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+
+  .tag.highlight { color: var(--accent); border-color: #1f3a5a; background: #111d2e; }
+
+  .params {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+    padding: 0.9rem 1rem;
+    background: rgba(0,0,0,0.25);
+    border-radius: 4px;
+    border: 1px solid var(--border);
+  }
+
+  .param { text-align: center; }
+  .param-val {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.88rem;
+    color: var(--accent);
+    display: block;
+    font-weight: 600;
+  }
+  .param-lbl {
+    font-size: 0.72rem;
+    color: var(--muted);
+    font-family: 'JetBrains Mono', monospace;
+    display: block;
+    margin-top: 0.1rem;
+    letter-spacing: 0.05em;
+  }
+
+  .card-abstract {
+    font-size: 0.93rem;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+
+  .card-link {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .card-link::after { content: ' →'; }
+
+  footer {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 1.5rem 0 3rem;
+    border-top: 1px solid var(--border);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--muted);
+    text-align: center;
+    letter-spacing: 0.06em;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <p class="eyebrow">Research Poster · Literature References</p>
+  <h1>M52 <em>(NGC 7654)</em></h1>
+  <p class="subtitle">Open Cluster · Cassiopeia · l = 112.82°, b = +0.43°</p>
+</header>
+
+<main>
+
+  <!-- Paper 1 -->
+  <a class="card" href="https://arxiv.org/abs/2107.03462" target="_blank" rel="noopener">
+    <p class="card-index">01 · Most Recent</p>
+    <p class="card-title">A study of the Czernik 2 and NGC 7654 open clusters using CCD UBV photometric and Gaia EDR3 data</p>
+    <p class="card-authors">Akbulut et al. — Astronomy & Astrophysics, 2021</p>
+    <div class="card-meta">
+      <span class="tag highlight">Gaia EDR3</span>
+      <span class="tag">CCD UBV</span>
+      <span class="tag">PARSEC isochrones</span>
+      <span class="tag">369 members</span>
+      <span class="tag">arXiv:2107.03462</span>
+    </div>
+    <div class="params">
+      <div class="param"><span class="param-val">120 ± 20 Myr</span><span class="param-lbl">Age</span></div>
+      <div class="param"><span class="param-val">1640 ± 82 pc</span><span class="param-lbl">Distance</span></div>
+      <div class="param"><span class="param-val">0.57 ± 0.04</span><span class="param-lbl">E(B−V)</span></div>
+    </div>
+    <p class="card-abstract">Combined CCD UBV photometry with Gaia EDR3 astrometry to identify 369 probable cluster members via proper motion filtering. Derived fundamental parameters using PARSEC isochrone fitting with a distance modulus of 13.20 ± 0.16 mag.</p>
+    <span class="card-link">arxiv.org/abs/2107.03462</span>
+  </a>
+
+  <!-- Paper 2 -->
+  <a class="card" href="https://arxiv.org/abs/astro-ph/0608022" target="_blank" rel="noopener">
+    <p class="card-index">02 · Near-Infrared Study</p>
+    <p class="card-title">Methods for improving open cluster fundamental parameters applied to M 52 and NGC 3960</p>
+    <p class="card-authors">Bonatto & Bica — Astronomy & Astrophysics, 2006</p>
+    <div class="card-meta">
+      <span class="tag highlight">2MASS JHK</span>
+      <span class="tag">Differential reddening correction</span>
+      <span class="tag">Field-star decontamination</span>
+      <span class="tag">arXiv:astro-ph/0608022</span>
+    </div>
+    <div class="params">
+      <div class="param"><span class="param-val">60 ± 10 Myr</span><span class="param-lbl">Age</span></div>
+      <div class="param"><span class="param-val">~1400 pc</span><span class="param-lbl">Distance</span></div>
+      <div class="param"><span class="param-val">0.58 (0.50–0.93)</span><span class="param-lbl">E(B−V)</span></div>
+    </div>
+    <p class="card-abstract">Derived accurate CMD, structural, and dynamical parameters for M52 using 2MASS near-infrared photometry. Applied field-star decontamination and differential reddening correction — a methodologically distinct approach from optical studies.</p>
+    <span class="card-link">arxiv.org/abs/astro-ph/0608022</span>
+  </a>
+
+  <!-- Paper 3 -->
+  <a class="card" href="https://www.aanda.org/articles/aa/pdf/2001/29/aa1127.pdf" target="_blank" rel="noopener">
+    <p class="card-index">03 · Wide-Field CCD Study</p>
+    <p class="card-title">NGC 7654: An interesting cluster to study star formation history of a young open cluster</p>
+    <p class="card-authors">Pandey et al. — Astronomy & Astrophysics, 2001</p>
+    <div class="card-meta">
+      <span class="tag highlight">CCD UBVRI</span>
+      <span class="tag">17 860 stars</span>
+      <span class="tag">Variable reddening</span>
+      <span class="tag">Bertelli isochrones</span>
+    </div>
+    <div class="params">
+      <div class="param"><span class="param-val">160 Myr</span><span class="param-lbl">Age</span></div>
+      <div class="param"><span class="param-val">1380 ± 70 pc</span><span class="param-lbl">Distance</span></div>
+      <div class="param"><span class="param-val">0.46 – 0.80</span><span class="param-lbl">E(B−V)</span></div>
+    </div>
+    <p class="card-abstract">Wide-field CCD UBVRI photometry of ~17 860 stars down to V ~ 20. Demonstrated spatially variable reddening across the cluster field, with implications for the star formation history and mass function of NGC 7654.</p>
+    <span class="card-link">aanda.org · aa1127.pdf</span>
+  </a>
+
+</main>
+
+<footer>M52 · NGC 7654 · Academic Poster Reference Page</footer>
+
+</body>
+</html>
